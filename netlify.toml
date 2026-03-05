@@ -1,0 +1,13 @@
+# Netlify 用設定（Next.js 静的エクスポート）
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# リダイレクト（SPA風にしたい場合はコメント解除）
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 200
